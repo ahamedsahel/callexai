@@ -1,4 +1,7 @@
+"use client";
+
 import Link from "next/link";
+import { motion } from "framer-motion";
 
 const industries = [
   { emoji: "🏥", name: "Clinics & Healthcare", description: "Book appointments, answer patient queries, send reminders." },
@@ -16,7 +19,13 @@ export function IndustriesSection() {
   return (
     <section className="py-24 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
+        <motion.div
+          initial={{ opacity: 0, y: 24 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-80px" }}
+          transition={{ duration: 0.55 }}
+          className="text-center mb-16"
+        >
           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[#4f8ef7]/25 bg-[#4f8ef7]/10 text-[#4f8ef7] text-xs font-semibold uppercase tracking-wider mb-4">
             Industries
           </div>
@@ -28,12 +37,16 @@ export function IndustriesSection() {
             Whether you run a clinic in Dubai or a recruitment agency in Riyadh,
             CallexAI is built to handle your calls in Arabic and English.
           </p>
-        </div>
+        </motion.div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-          {industries.map((ind) => (
-            <div
+          {industries.map((ind, i) => (
+            <motion.div
               key={ind.name}
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-60px" }}
+              transition={{ delay: (i % 3) * 0.08, duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
               className="glass-card rounded-2xl p-5 hover:border-[#4f8ef7]/25 hover:scale-[1.01] transition-all duration-300 flex items-start gap-4"
             >
               <div className="w-12 h-12 rounded-xl bg-[#0d1340] border border-[#1e40af]/20 flex items-center justify-center text-2xl flex-shrink-0">
@@ -43,18 +56,24 @@ export function IndustriesSection() {
                 <h3 className="text-sm font-semibold text-white mb-1">{ind.name}</h3>
                 <p className="text-xs text-[#64748b] leading-relaxed">{ind.description}</p>
               </div>
-            </div>
+            </motion.div>
           ))}
         </div>
 
-        <div className="mt-10 text-center">
+        <motion.div
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true }}
+          transition={{ delay: 0.3 }}
+          className="mt-10 text-center"
+        >
           <Link
             href="/industries"
             className="inline-flex items-center gap-2 text-[#4f8ef7] hover:text-white font-medium transition-colors"
           >
             See industry-specific solutions →
           </Link>
-        </div>
+        </motion.div>
       </div>
     </section>
   );

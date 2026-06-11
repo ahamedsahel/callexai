@@ -1,5 +1,8 @@
+"use client";
+
 import Link from "next/link";
 import { CheckCircle2 } from "lucide-react";
+import { motion } from "framer-motion";
 
 const plans = [
   {
@@ -63,7 +66,13 @@ export function PricingPreviewSection() {
   return (
     <section className="py-24 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
+        <motion.div
+          initial={{ opacity: 0, y: 24 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-80px" }}
+          transition={{ duration: 0.55 }}
+          className="text-center mb-16"
+        >
           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[#4f8ef7]/25 bg-[#4f8ef7]/10 text-[#4f8ef7] text-xs font-semibold uppercase tracking-wider mb-4">
             Pricing
           </div>
@@ -74,12 +83,16 @@ export function PricingPreviewSection() {
           <p className="text-lg text-[#64748b] max-w-2xl mx-auto">
             Start with a free trial. Scale as you grow. Cancel any time.
           </p>
-        </div>
+        </motion.div>
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-          {plans.map((plan) => (
-            <div
+          {plans.map((plan, i) => (
+            <motion.div
               key={plan.name}
+              initial={{ opacity: 0, y: 32 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-60px" }}
+              transition={{ delay: i * 0.1, duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
               className={`relative rounded-2xl p-6 border transition-all duration-300 ${
                 plan.featured
                   ? "bg-gradient-to-b from-[#0d1340] to-[#111a52] border-[#4f8ef7]/40 shadow-xl shadow-blue-500/10 scale-[1.02]"
@@ -122,18 +135,24 @@ export function PricingPreviewSection() {
               >
                 {plan.cta}
               </Link>
-            </div>
+            </motion.div>
           ))}
         </div>
 
-        <div className="mt-8 text-center">
+        <motion.div
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true }}
+          transition={{ delay: 0.35 }}
+          className="mt-8 text-center"
+        >
           <Link
             href="/pricing"
             className="inline-flex items-center gap-2 text-[#4f8ef7] hover:text-white font-medium transition-colors"
           >
             View full pricing with all features →
           </Link>
-        </div>
+        </motion.div>
       </div>
     </section>
   );

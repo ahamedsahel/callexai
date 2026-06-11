@@ -1,3 +1,5 @@
+"use client";
+
 import {
   Phone,
   TrendingUp,
@@ -9,6 +11,7 @@ import {
   Moon,
 } from "lucide-react";
 import Link from "next/link";
+import { motion } from "framer-motion";
 
 const useCases = [
   {
@@ -82,7 +85,13 @@ export function UseCasesSection() {
     <section className="py-24 relative">
       <div className="absolute inset-0 section-glow" />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
-        <div className="text-center mb-16">
+        <motion.div
+          initial={{ opacity: 0, y: 24 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-80px" }}
+          transition={{ duration: 0.55 }}
+          className="text-center mb-16"
+        >
           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[#4f8ef7]/25 bg-[#4f8ef7]/10 text-[#4f8ef7] text-xs font-semibold uppercase tracking-wider mb-4">
             Use Cases
           </div>
@@ -93,12 +102,16 @@ export function UseCasesSection() {
           <p className="text-lg text-[#64748b] max-w-2xl mx-auto">
             Deploy specialized AI agents for every stage of your customer journey — from first contact to loyal customer.
           </p>
-        </div>
+        </motion.div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          {useCases.map((uc) => (
-            <div
+          {useCases.map((uc, i) => (
+            <motion.div
               key={uc.title}
+              initial={{ opacity: 0, y: 28 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-60px" }}
+              transition={{ delay: (i % 4) * 0.08, duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
               className="glass-card rounded-2xl p-5 hover:border-[#4f8ef7]/30 hover:scale-[1.02] transition-all duration-300 relative group"
             >
               {uc.badge && (
@@ -115,18 +128,24 @@ export function UseCasesSection() {
               </div>
               <h3 className="text-base font-semibold text-white mb-2">{uc.title}</h3>
               <p className="text-sm text-[#64748b] leading-relaxed">{uc.description}</p>
-            </div>
+            </motion.div>
           ))}
         </div>
 
-        <div className="mt-10 text-center">
+        <motion.div
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true }}
+          transition={{ delay: 0.3 }}
+          className="mt-10 text-center"
+        >
           <Link
             href="/solutions"
             className="inline-flex items-center gap-2 text-[#4f8ef7] hover:text-white font-medium transition-colors"
           >
             Explore all solutions →
           </Link>
-        </div>
+        </motion.div>
       </div>
     </section>
   );

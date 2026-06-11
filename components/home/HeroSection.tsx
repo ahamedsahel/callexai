@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { ArrowRight, Play, CheckCircle2 } from "lucide-react";
+import { motion } from "framer-motion";
 
 const heroStats = [
   { value: "24/7", label: "Always available" },
@@ -16,6 +17,15 @@ const heroBadges = [
   "CRM integration",
 ];
 
+const fadeUp = {
+  hidden: { opacity: 0, y: 24 },
+  show: (i: number) => ({
+    opacity: 1,
+    y: 0,
+    transition: { delay: i * 0.08, duration: 0.55, ease: [0.22, 1, 0.36, 1] },
+  }),
+};
+
 export function HeroSection() {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
@@ -27,26 +37,46 @@ export function HeroSection() {
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center">
         {/* Badge */}
-        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-[#4f8ef7]/25 bg-[#4f8ef7]/10 text-[#4f8ef7] text-sm font-medium mb-8">
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5 }}
+          className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-[#4f8ef7]/25 bg-[#4f8ef7]/10 text-[#4f8ef7] text-sm font-medium mb-8"
+        >
           <span className="w-2 h-2 rounded-full bg-[#4f8ef7] animate-pulse" />
           AI Voice Agents for UAE & GCC Businesses
-        </div>
+        </motion.div>
 
         {/* Headline */}
-        <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white leading-[1.1] tracking-tight mb-6 max-w-5xl mx-auto">
+        <motion.h1
+          initial={{ opacity: 0, y: 24 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.1, duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+          className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white leading-[1.1] tracking-tight mb-6 max-w-5xl mx-auto"
+        >
           Replace Missed Calls With{" "}
           <span className="gradient-text">Intelligent AI</span>{" "}
           Conversations
-        </h1>
+        </motion.h1>
 
         {/* Subheadline */}
-        <p className="text-xl sm:text-2xl text-[#64748b] leading-relaxed mb-8 max-w-3xl mx-auto">
+        <motion.p
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.2, duration: 0.55 }}
+          className="text-xl sm:text-2xl text-[#64748b] leading-relaxed mb-8 max-w-3xl mx-auto"
+        >
           Deploy an AI voice agent in minutes. Answer every inbound call, qualify leads,
           book appointments, and support customers — 24/7, in Arabic and English.
-        </p>
+        </motion.p>
 
         {/* Feature badges */}
-        <div className="flex flex-wrap items-center justify-center gap-3 mb-10">
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 0.3, duration: 0.5 }}
+          className="flex flex-wrap items-center justify-center gap-3 mb-10"
+        >
           {heroBadges.map((badge) => (
             <div
               key={badge}
@@ -56,10 +86,15 @@ export function HeroSection() {
               {badge}
             </div>
           ))}
-        </div>
+        </motion.div>
 
         {/* CTA buttons */}
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.35, duration: 0.5 }}
+          className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16"
+        >
           <Link
             href="/demo"
             className="group flex items-center gap-2 px-8 py-4 rounded-xl bg-gradient-to-r from-[#2563eb] to-[#7c3aed] text-white font-semibold text-lg shadow-xl shadow-blue-500/25 hover:opacity-90 transition-all duration-200"
@@ -74,10 +109,15 @@ export function HeroSection() {
             <Play className="w-5 h-5 text-[#4f8ef7]" />
             See How It Works
           </Link>
-        </div>
+        </motion.div>
 
         {/* Stats */}
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 max-w-3xl mx-auto">
+        <motion.div
+          initial={{ opacity: 0, y: 24 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.45, duration: 0.55 }}
+          className="grid grid-cols-2 sm:grid-cols-4 gap-6 max-w-3xl mx-auto"
+        >
           {heroStats.map((stat) => (
             <div
               key={stat.value}
@@ -89,10 +129,15 @@ export function HeroSection() {
               <div className="text-sm text-[#64748b]">{stat.label}</div>
             </div>
           ))}
-        </div>
+        </motion.div>
 
         {/* Dashboard mockup preview */}
-        <div className="mt-20 relative max-w-5xl mx-auto">
+        <motion.div
+          initial={{ opacity: 0, y: 40 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.55, duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+          className="mt-20 relative max-w-5xl mx-auto"
+        >
           <div className="absolute inset-0 bg-gradient-to-t from-[#05071a] via-transparent to-transparent z-10 pointer-events-none" style={{top: "60%"}} />
           <div className="glass-card rounded-3xl overflow-hidden border border-[#4f8ef7]/20 shadow-2xl shadow-blue-500/10">
             {/* Browser chrome */}
@@ -154,7 +199,7 @@ export function HeroSection() {
               </div>
             </div>
           </div>
-        </div>
+        </motion.div>
       </div>
     </section>
   );

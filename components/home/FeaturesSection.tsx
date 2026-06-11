@@ -1,9 +1,14 @@
+"use client";
+
 import Link from "next/link";
 import {
   Mic, Globe, ArrowRightLeft, Voicemail, FileText, Brain,
   Database, Calendar, Bell, BarChart3, Webhook, Shield,
   Clock, Languages,
 } from "lucide-react";
+import { motion } from "framer-motion";
+import { useInView } from "framer-motion";
+import { useRef } from "react";
 
 const features = [
   {
@@ -102,11 +107,46 @@ const categoryColors: Record<string, string> = {
   Security: "text-red-400 bg-red-400/10",
 };
 
+function FeatureCard({ feature, index }: { feature: typeof features[0]; index: number }) {
+  const ref = useRef(null);
+  const inView = useInView(ref, { once: true, margin: "-60px" });
+
+  return (
+    <motion.div
+      ref={ref}
+      initial={{ opacity: 0, y: 28 }}
+      animate={inView ? { opacity: 1, y: 0 } : {}}
+      transition={{ delay: (index % 4) * 0.07, duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+      className="glass-card rounded-2xl p-5 hover:border-[#4f8ef7]/25 hover:bg-[#0d1340]/80 transition-all duration-300 group"
+    >
+      <div className="flex items-start gap-3 mb-3">
+        <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#2563eb]/20 to-[#7c3aed]/20 border border-[#4f8ef7]/15 flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
+          <feature.icon className="w-4.5 h-4.5 text-[#4f8ef7]" style={{width:"18px",height:"18px"}} />
+        </div>
+        <span className={`text-xs font-medium px-2 py-0.5 rounded-full ${categoryColors[feature.category] || "text-[#4f8ef7] bg-[#4f8ef7]/10"}`}>
+          {feature.category}
+        </span>
+      </div>
+      <h3 className="text-sm font-semibold text-white mb-1.5">{feature.title}</h3>
+      <p className="text-xs text-[#64748b] leading-relaxed">{feature.description}</p>
+    </motion.div>
+  );
+}
+
 export function FeaturesSection() {
+  const headerRef = useRef(null);
+  const headerInView = useInView(headerRef, { once: true, margin: "-80px" });
+
   return (
     <section className="py-24 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
+        <motion.div
+          ref={headerRef}
+          initial={{ opacity: 0, y: 24 }}
+          animate={headerInView ? { opacity: 1, y: 0 } : {}}
+          transition={{ duration: 0.55 }}
+          className="text-center mb-16"
+        >
           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[#4f8ef7]/25 bg-[#4f8ef7]/10 text-[#4f8ef7] text-xs font-semibold uppercase tracking-wider mb-4">
             Features
           </div>
@@ -117,36 +157,28 @@ export function FeaturesSection() {
           <p className="text-lg text-[#64748b] max-w-2xl mx-auto">
             A complete AI voice platform built for business — not just a chatbot with a voice.
           </p>
-        </div>
+        </motion.div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
-          {features.map((feature) => (
-            <div
-              key={feature.title}
-              className="glass-card rounded-2xl p-5 hover:border-[#4f8ef7]/25 hover:bg-[#0d1340]/80 transition-all duration-300 group"
-            >
-              <div className="flex items-start gap-3 mb-3">
-                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#2563eb]/20 to-[#7c3aed]/20 border border-[#4f8ef7]/15 flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
-                  <feature.icon className="w-4.5 h-4.5 text-[#4f8ef7]" style={{width:"18px",height:"18px"}} />
-                </div>
-                <span className={`text-xs font-medium px-2 py-0.5 rounded-full ${categoryColors[feature.category] || "text-[#4f8ef7] bg-[#4f8ef7]/10"}`}>
-                  {feature.category}
-                </span>
-              </div>
-              <h3 className="text-sm font-semibold text-white mb-1.5">{feature.title}</h3>
-              <p className="text-xs text-[#64748b] leading-relaxed">{feature.description}</p>
-            </div>
+          {features.map((feature, i) => (
+            <FeatureCard key={feature.title} feature={feature} index={i} />
           ))}
         </div>
 
-        <div className="mt-10 text-center">
+        <motion.div
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true }}
+          transition={{ delay: 0.2 }}
+          className="mt-10 text-center"
+        >
           <Link
             href="/features"
             className="inline-flex items-center gap-2 px-8 py-4 rounded-xl border border-[#1e40af]/30 bg-[#0d1340]/50 text-white font-semibold hover:border-[#4f8ef7]/40 hover:bg-[#0d1340] transition-all"
           >
             View All Features →
           </Link>
-        </div>
+        </motion.div>
       </div>
     </section>
   );

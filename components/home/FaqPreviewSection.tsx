@@ -1,4 +1,7 @@
+"use client";
+
 import Link from "next/link";
+import { motion } from "framer-motion";
 
 const faqs = [
   {
@@ -32,35 +35,51 @@ export function FaqPreviewSection() {
     <section className="py-24 relative">
       <div className="absolute inset-0 section-glow" />
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 relative">
-        <div className="text-center mb-12">
+        <motion.div
+          initial={{ opacity: 0, y: 24 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-80px" }}
+          transition={{ duration: 0.55 }}
+          className="text-center mb-12"
+        >
           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[#4f8ef7]/25 bg-[#4f8ef7]/10 text-[#4f8ef7] text-xs font-semibold uppercase tracking-wider mb-4">
             FAQ
           </div>
           <h2 className="text-4xl font-bold text-white mb-4">
             Common <span className="gradient-text">questions</span>
           </h2>
-        </div>
+        </motion.div>
 
         <div className="space-y-3">
-          {faqs.map((faq) => (
-            <div
+          {faqs.map((faq, i) => (
+            <motion.div
               key={faq.q}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-40px" }}
+              transition={{ delay: i * 0.07, duration: 0.45 }}
               className="glass-card rounded-2xl p-5 hover:border-[#4f8ef7]/25 transition-all duration-300"
             >
               <h3 className="text-sm font-semibold text-white mb-2">{faq.q}</h3>
               <p className="text-sm text-[#64748b] leading-relaxed">{faq.a}</p>
-            </div>
+            </motion.div>
           ))}
         </div>
 
-        <div className="mt-8 text-center">
+        <motion.div
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true }}
+          transition={{ delay: 0.5 }}
+          className="mt-8 text-center"
+        >
           <Link
             href="/faq"
             className="inline-flex items-center gap-2 text-[#4f8ef7] hover:text-white font-medium transition-colors"
           >
             View all FAQs →
           </Link>
-        </div>
+        </motion.div>
       </div>
     </section>
   );
