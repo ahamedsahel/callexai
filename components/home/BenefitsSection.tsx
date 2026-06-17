@@ -5,33 +5,33 @@ const benefits = [
     icon: TrendingUp,
     title: "More revenue, fewer missed opportunities",
     description:
-      "Every call is answered. Every lead is captured. Every appointment is confirmed. Stop losing business to unanswered phones.",
-    metric: "3x",
-    metricLabel: "more leads captured",
+      "Capture caller details, qualify intent, and route high-value inquiries before they cool down.",
+    metric: "More",
+    metricLabel: "qualified leads",
   },
   {
     icon: Clock,
     title: "Save 20+ hours per week",
     description:
       "Stop your team from spending hours on phone tag, data entry, and follow-up calls. Let your AI handle the repetitive work.",
-    metric: "20h",
-    metricLabel: "saved per week",
+    metric: "Hours",
+    metricLabel: "saved weekly",
   },
   {
     icon: DollarSign,
-    title: "Cut receptionist costs by 80%",
+    title: "Control reception and support costs",
     description:
-      "A CallexAI agent costs a fraction of a full-time employee — and never calls in sick, takes a break, or goes home at 5 PM.",
-    metric: "80%",
-    metricLabel: "cost reduction",
+      "Use AI for overflow, after-hours, and repetitive calls while your team focuses on callers who need human judgment.",
+    metric: "Lower",
+    metricLabel: "cost per call",
   },
   {
     icon: Zap,
     title: "Instant, consistent responses",
     description:
-      "Your AI agent responds in under 1 second, every time. No hold music. No 'let me check'. Just fast, accurate answers.",
-    metric: "< 1s",
-    metricLabel: "response time",
+      "Give callers consistent answers from your approved knowledge base, with human fallback when confidence is low.",
+    metric: "~1s",
+    metricLabel: "typical response",
   },
   {
     icon: Globe,
@@ -65,7 +65,7 @@ export function BenefitsSection() {
             <span className="gradient-text">real businesses</span>
           </h2>
           <p className="text-lg text-[#64748b] max-w-2xl mx-auto">
-            CallexAI isn't just an automation tool — it's a revenue engine that works around the clock.
+            CallexAI isn&apos;t just an automation tool — it&apos;s a revenue engine that works around the clock.
           </p>
         </div>
 

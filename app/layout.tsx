@@ -29,7 +29,22 @@ export const metadata: Metadata = {
       "AI voice agents that answer calls, qualify leads, book appointments, and support customers 24/7.",
     url: "https://callexai.com",
     siteName: "CallexAI",
+    images: [
+      {
+        url: "/images/callexai-logo.png",
+        width: 1254,
+        height: 1254,
+        alt: "CallexAI official logo",
+      },
+    ],
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "CallexAI — AI Voice Agents for UAE & GCC Businesses",
+    description:
+      "AI voice agents that answer calls, qualify leads, book appointments, and support customers 24/7.",
+    images: ["/images/callexai-logo.png"],
   },
 };
 

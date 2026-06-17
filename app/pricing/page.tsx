@@ -5,7 +5,7 @@ import { CheckCircle2, X, HelpCircle } from "lucide-react";
 export const metadata: Metadata = {
   title: "Pricing — CallexAI | Transparent AI Voice Agent Pricing for UAE Businesses",
   description:
-    "CallexAI pricing plans starting from AED 499/month. Starter, Growth, Pro, and Enterprise plans. 14-day free trial. No setup fees. Cancel any time.",
+    "CallexAI pricing plans starting from AED 499/month. Starter, Growth, Pro, and Enterprise plans for AI voice agents, call minutes, integrations, and support.",
 };
 
 const plans = [
@@ -15,7 +15,7 @@ const plans = [
     annualPrice: "399",
     period: "AED/month",
     description: "For small businesses ready to automate their first phone line.",
-    cta: "Start Free Trial",
+    cta: "Request Trial Access",
     href: "/demo",
     featured: false,
     badge: null,
@@ -47,7 +47,7 @@ const plans = [
     annualPrice: "1,049",
     period: "AED/month",
     description: "For growing businesses that need more capacity and integrations.",
-    cta: "Start Free Trial",
+    cta: "Request Trial Access",
     href: "/demo",
     featured: true,
     badge: "Most Popular",
@@ -70,7 +70,7 @@ const plans = [
       api: false,
       voiceSelection: "Premium voices",
       support: "Priority email + chat",
-      sla: "99.9% uptime",
+      sla: "Priority monitoring",
     },
   },
   {
@@ -102,7 +102,7 @@ const plans = [
       api: "REST API + webhooks",
       voiceSelection: "Custom voice cloning",
       support: "Dedicated account manager",
-      sla: "99.9% uptime",
+      sla: "Priority monitoring",
     },
   },
   {
@@ -173,7 +173,7 @@ const addOns = [
 const faqs = [
   {
     q: "Is there a free trial?",
-    a: "Yes. Every plan includes a 14-day free trial. No credit card required to start.",
+    a: "Trial access is available for qualified businesses so you can validate voice quality, workflows, and integrations before committing.",
   },
   {
     q: "What happens if I exceed my monthly minutes?",
@@ -220,7 +220,7 @@ export default function PricingPage() {
             <span className="gradient-text">no surprises</span>
           </h1>
           <p className="text-xl text-[#64748b] max-w-2xl mx-auto leading-relaxed mb-6">
-            Start with a 14-day free trial. Scale as you grow. No setup fees. Cancel any time.
+            Choose the plan that matches your call volume, integrations, and support needs. Trial access is available for qualified businesses.
           </p>
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#0d1340] border border-[#1e40af]/20 text-sm text-[#94a3b8]">
             💡 Save up to 20% with annual billing
@@ -432,17 +432,17 @@ export default function PricingPage() {
       <section className="py-24 relative">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-4xl font-bold text-white mb-4">
-            Start your <span className="gradient-text">free 14-day trial</span>
+            Test your <span className="gradient-text">real call flow</span>
           </h2>
           <p className="text-lg text-[#64748b] mb-8">
-            No credit card required. Full access to all Growth features. Cancel any time.
+            Validate voice quality, handoff rules, transcripts, summaries, and integrations before rollout.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
               href="/demo"
               className="inline-flex items-center justify-center gap-2 px-10 py-5 rounded-xl bg-gradient-to-r from-[#2563eb] to-[#7c3aed] text-white font-bold text-lg shadow-xl shadow-blue-500/25 hover:opacity-90 transition-all"
             >
-              Start Free Trial
+              Request Trial Access
             </Link>
             <Link
               href="/contact"
@@ -452,7 +452,7 @@ export default function PricingPage() {
             </Link>
           </div>
           <p className="text-sm text-[#475569] mt-6">
-            Free trial includes all Growth features · No credit card · Cancel any time
+            Trial scope depends on your use case, call volume, and integration requirements
           </p>
         </div>
       </section>

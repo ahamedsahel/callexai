@@ -22,7 +22,7 @@ const solutions = [
       "Deploy an AI receptionist that greets every caller professionally, answers frequently asked questions, captures caller details, and routes calls to the right person or team — 24 hours a day, 7 days a week.",
     usedBy: "Clinics, law firms, real estate agencies, professional services",
     outcomes: [
-      "Zero missed calls during business hours and after hours",
+      "Reduced missed calls during business hours and after hours",
       "Consistent, professional greeting on every call",
       "Instant answers to common questions (hours, prices, directions)",
       "Caller details captured and synced to your CRM",
@@ -41,7 +41,7 @@ const solutions = [
       "Launch outbound sales campaigns with an AI agent that calls your prospects, delivers personalized pitches, handles objections, and passes warm leads directly to your closers.",
     usedBy: "Sales teams, real estate companies, training institutes, financial services",
     outcomes: [
-      "Call hundreds of leads per day without hiring more staff",
+      "Increase outbound reach without adding manual calling work",
       "Consistent pitch delivery on every call",
       "Objection handling scripts that convert",
       "Warm lead handoff with full call context",
@@ -60,7 +60,7 @@ const solutions = [
       "Handle common support requests automatically. Your AI answers product questions, checks order status, processes basic requests, and escalates complex cases to your human team.",
     usedBy: "E-commerce, telecom, utilities, retail, SaaS companies",
     outcomes: [
-      "Resolve up to 70% of support calls without human involvement",
+      "Deflect repetitive support calls with knowledge-base answers",
       "24/7 support without staffing costs",
       "Consistent answers from your knowledge base",
       "Smart escalation for complex cases",
@@ -79,9 +79,9 @@ const solutions = [
       "Your AI agent asks the right discovery questions, scores leads based on your criteria, and routes only qualified prospects to your sales team — so your team spends time closing, not qualifying.",
     usedBy: "Real estate, financial services, recruitment agencies, high-ticket B2B",
     outcomes: [
-      "Qualification at scale — hundreds of leads per day",
+      "Qualification at scale for inbound and outbound lead lists",
       "Customizable scoring criteria per your sales process",
-      "Hot leads routed to sales instantly",
+      "Hot leads routed to sales with call context",
       "Cold leads nurtured with automated follow-up",
       "Full call recordings and summaries for review",
     ],
@@ -117,7 +117,7 @@ const solutions = [
       "Your AI conducts structured phone screenings, assesses qualifications, and shortlists candidates — so your HR team spends time with people who actually fit the role.",
     usedBy: "HR consulting firms, recruitment agencies, corporate HR departments",
     outcomes: [
-      "Screen 10x more candidates in the same time",
+      "Screen more candidates with a consistent first-round process",
       "Consistent screening questions across all candidates",
       "Automatic shortlisting based on your criteria",
       "Full transcripts and AI summaries for every screening",
@@ -139,7 +139,7 @@ const solutions = [
       "Re-engage leads who went cold automatically",
       "Scheduled follow-up at optimal times",
       "Multiple touchpoints without manual effort",
-      "Re-engaged leads routed to your team instantly",
+      "Re-engaged leads routed to your team with clear next steps",
       "Full analytics on re-engagement rates",
     ],
     setup: "Configure follow-up sequences and connect your lead list.",
@@ -155,7 +155,7 @@ const solutions = [
       "When your office is closed, your AI keeps working. It answers calls, captures inquiries, books callbacks for the next business day, and sends your team a full summary in the morning.",
     usedBy: "All businesses that receive calls outside 9–6 hours",
     outcomes: [
-      "Zero missed calls after business hours",
+      "Reduced missed calls after business hours",
       "Callbacks scheduled for the next day automatically",
       "Morning summary of all overnight inquiries",
       "Emergency escalation for urgent calls",

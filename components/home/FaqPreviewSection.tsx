@@ -14,7 +14,7 @@ const faqs = [
   },
   {
     q: "What happens if a caller needs to speak to a human?",
-    a: "Your AI agent can instantly transfer the call to any team member or department. Human handoff is always available.",
+    a: "Your AI agent can transfer the call to any team member or department with the caller context. Human handoff is always available.",
   },
   {
     q: "Can CallexAI integrate with my existing CRM?",
@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     q: "How is my call data stored and protected?",
-    a: "All data is encrypted at rest and in transit. You own your data. We follow GDPR-compliant practices and never sell your information.",
+    a: "Data is encrypted at rest and in transit. You own your data. We support GDPR-ready workflows and never sell your information.",
   },
   {
     q: "Can I get a local UAE phone number?",

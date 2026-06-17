@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { Phone, Mail, MapPin } from "lucide-react";
+import { Mail, MapPin } from "lucide-react";
+import { BrandLogo } from "@/components/BrandLogo";
 
 const footerLinks = {
   Product: [
@@ -36,9 +37,7 @@ export function Footer() {
           {/* Brand */}
           <div className="lg:col-span-2">
             <Link href="/" className="flex items-center gap-2 mb-4">
-              <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-[#4f8ef7] to-[#8b5cf6] flex items-center justify-center">
-                <Phone className="w-4 h-4 text-white fill-white" />
-              </div>
+              <BrandLogo />
               <span className="text-xl font-bold text-white">
                 Callex<span className="gradient-text">AI</span>
               </span>

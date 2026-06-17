@@ -5,7 +5,7 @@ const solutions = [
   {
     icon: Phone,
     title: "Answer Every Call",
-    description: "Your AI agent picks up every inbound call instantly — no rings, no voicemail, no wait time.",
+    description: "Your AI agent answers quickly, captures caller intent, and routes each conversation based on your rules.",
   },
   {
     icon: Bot,
@@ -20,7 +20,7 @@ const solutions = [
   {
     icon: Users,
     title: "Transfer to Humans",
-    description: "When a conversation needs a human touch, your AI instantly hands off to the right team member.",
+    description: "When a conversation needs a human touch, your AI hands off with the caller context and next step.",
   },
 ];
 
@@ -48,10 +48,10 @@ export function SolutionSection() {
             <div className="space-y-4 mb-8">
               {[
                 "Works 24/7 including weekends and public holidays",
-                "Handles unlimited simultaneous calls",
-                "Speaks Arabic, English, and 10+ other languages",
+                "Handles multiple simultaneous calls based on your plan",
+                "Speaks Arabic and English, with other languages available",
                 "Integrates with your existing CRM and calendar",
-                "Costs a fraction of a human receptionist",
+                "Keeps recordings, summaries, and outcomes in one dashboard",
               ].map((point) => (
                 <div key={point} className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 text-[#4f8ef7] mt-0.5 flex-shrink-0" />

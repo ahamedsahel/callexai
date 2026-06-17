@@ -6,25 +6,16 @@ import { motion } from "framer-motion";
 
 const heroStats = [
   { value: "24/7", label: "Always available" },
-  { value: "< 1s", label: "Response time" },
-  { value: "10+", label: "Languages" },
-  { value: "99.9%", label: "Uptime SLA" },
+  { value: "~1s", label: "Typical response" },
+  { value: "AR/EN", label: "Arabic & English" },
+  { value: "Live", label: "Monitoring & handoff" },
 ];
 
 const heroBadges = [
-  "No missed calls",
+  "Reduce missed calls",
   "Arabic & English",
-  "CRM integration",
+  "CRM & calendar ready",
 ];
-
-const fadeUp = {
-  hidden: { opacity: 0, y: 24 },
-  show: (i: number) => ({
-    opacity: 1,
-    y: 0,
-    transition: { delay: i * 0.08, duration: 0.55, ease: [0.22, 1, 0.36, 1] },
-  }),
-};
 
 export function HeroSection() {
   return (
@@ -66,8 +57,9 @@ export function HeroSection() {
           transition={{ delay: 0.2, duration: 0.55 }}
           className="text-xl sm:text-2xl text-[#64748b] leading-relaxed mb-8 max-w-3xl mx-auto"
         >
-          Deploy an AI voice agent in minutes. Answer every inbound call, qualify leads,
-          book appointments, and support customers — 24/7, in Arabic and English.
+          Deploy a trained AI voice agent for inbound calls, lead qualification,
+          appointment booking, and after-hours support — with Arabic and English
+          conversations, human handoff, and clear reporting.
         </motion.p>
 
         {/* Feature badges */}

@@ -18,24 +18,21 @@ const demoIncludes = [
   "Pricing and next steps discussion",
 ];
 
-const testimonials = [
+const demoChecks = [
   {
-    quote: "The demo was incredibly useful. We saw exactly how it would work for our clinic and went live the same week.",
-    name: "Dr. Fatima Al Zaabi",
-    title: "Medical Director",
-    company: "Al Zaabi Clinic, Dubai",
+    title: "Voice quality in your language",
+    description:
+      "Hear Arabic and English examples, including how the agent handles interruptions, unclear answers, and language switching.",
   },
   {
-    quote: "I was skeptical about AI calls, but the demo showed me how natural the conversations were. Our team loved it.",
-    name: "Khalid Nasser",
-    title: "Sales Director",
-    company: "Premium Real Estate, Abu Dhabi",
+    title: "A real handoff path",
+    description:
+      "See exactly when the AI transfers to a person, what summary is passed, and what happens if nobody is available.",
   },
   {
-    quote: "We screened 200 candidates in a week using CallexAI. The demo showed us how quickly we could get started.",
-    name: "Rania Hassan",
-    title: "Head of Talent",
-    company: "Gulf HR Consulting, Dubai",
+    title: "Your data flow",
+    description:
+      "Review where leads, bookings, transcripts, recordings, and call outcomes go after every conversation.",
   },
 ];
 
@@ -89,15 +86,12 @@ export default function DemoPage() {
                 </div>
               </div>
 
-              {/* Social proof */}
+              {/* Buyer checks */}
               <div className="space-y-4">
-                {testimonials.map((t) => (
-                  <div key={t.name} className="glass-card rounded-xl p-4 border-l-4 border-[#4f8ef7]/40">
-                    <p className="text-sm text-[#94a3b8] italic mb-2">&ldquo;{t.quote}&rdquo;</p>
-                    <div className="text-xs">
-                      <span className="text-white font-medium">{t.name}</span>
-                      <span className="text-[#475569]"> · {t.title}, {t.company}</span>
-                    </div>
+                {demoChecks.map((item) => (
+                  <div key={item.title} className="glass-card rounded-xl p-4 border-l-4 border-[#4f8ef7]/40">
+                    <h3 className="text-sm font-semibold text-white mb-1">{item.title}</h3>
+                    <p className="text-sm text-[#94a3b8]">{item.description}</p>
                   </div>
                 ))}
               </div>
@@ -110,12 +104,18 @@ export default function DemoPage() {
                 Fill in your details and we&apos;ll confirm your slot within 2 hours.
               </p>
 
-              <form className="space-y-4">
+              <form
+                action="mailto:suhailasahal73@gmail.com"
+                method="post"
+                encType="text/plain"
+                className="space-y-4"
+              >
                 <div className="grid grid-cols-2 gap-4">
                   <div>
                     <label className="block text-xs font-medium text-[#94a3b8] mb-1.5">First Name *</label>
                     <input
                       type="text"
+                      name="firstName"
                       required
                       placeholder="Ahmed"
                       className="w-full px-4 py-3 rounded-xl bg-[#0d1340] border border-[#1e40af]/20 text-white placeholder-[#334155] focus:outline-none focus:border-[#4f8ef7]/50 text-sm"
@@ -125,6 +125,7 @@ export default function DemoPage() {
                     <label className="block text-xs font-medium text-[#94a3b8] mb-1.5">Last Name *</label>
                     <input
                       type="text"
+                      name="lastName"
                       required
                       placeholder="Al Mansouri"
                       className="w-full px-4 py-3 rounded-xl bg-[#0d1340] border border-[#1e40af]/20 text-white placeholder-[#334155] focus:outline-none focus:border-[#4f8ef7]/50 text-sm"
@@ -136,6 +137,7 @@ export default function DemoPage() {
                   <label className="block text-xs font-medium text-[#94a3b8] mb-1.5">Work Email *</label>
                   <input
                     type="email"
+                    name="email"
                     required
                     placeholder="ahmed@company.ae"
                     className="w-full px-4 py-3 rounded-xl bg-[#0d1340] border border-[#1e40af]/20 text-white placeholder-[#334155] focus:outline-none focus:border-[#4f8ef7]/50 text-sm"
@@ -146,6 +148,7 @@ export default function DemoPage() {
                   <label className="block text-xs font-medium text-[#94a3b8] mb-1.5">Phone / WhatsApp *</label>
                   <input
                     type="tel"
+                    name="phone"
                     required
                     placeholder="+971 50 XXX XXXX"
                     className="w-full px-4 py-3 rounded-xl bg-[#0d1340] border border-[#1e40af]/20 text-white placeholder-[#334155] focus:outline-none focus:border-[#4f8ef7]/50 text-sm"
@@ -156,6 +159,7 @@ export default function DemoPage() {
                   <label className="block text-xs font-medium text-[#94a3b8] mb-1.5">Company Name *</label>
                   <input
                     type="text"
+                    name="company"
                     required
                     placeholder="Your company"
                     className="w-full px-4 py-3 rounded-xl bg-[#0d1340] border border-[#1e40af]/20 text-white placeholder-[#334155] focus:outline-none focus:border-[#4f8ef7]/50 text-sm"
@@ -165,6 +169,7 @@ export default function DemoPage() {
                 <div>
                   <label className="block text-xs font-medium text-[#94a3b8] mb-1.5">Industry *</label>
                   <select
+                    name="industry"
                     required
                     className="w-full px-4 py-3 rounded-xl bg-[#0d1340] border border-[#1e40af]/20 text-white focus:outline-none focus:border-[#4f8ef7]/50 text-sm"
                   >
@@ -185,6 +190,7 @@ export default function DemoPage() {
                 <div>
                   <label className="block text-xs font-medium text-[#94a3b8] mb-1.5">Primary use case</label>
                   <select
+                    name="useCase"
                     className="w-full px-4 py-3 rounded-xl bg-[#0d1340] border border-[#1e40af]/20 text-white focus:outline-none focus:border-[#4f8ef7]/50 text-sm"
                   >
                     <option value="">What do you need most?</option>
@@ -204,6 +210,7 @@ export default function DemoPage() {
                     How many calls does your business receive per month?
                   </label>
                   <select
+                    name="monthlyCallVolume"
                     className="w-full px-4 py-3 rounded-xl bg-[#0d1340] border border-[#1e40af]/20 text-white focus:outline-none focus:border-[#4f8ef7]/50 text-sm"
                   >
                     <option value="">Select range</option>

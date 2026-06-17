@@ -4,7 +4,7 @@ const trustItems = [
   {
     icon: Lock,
     title: "End-to-End Encryption",
-    description: "All call recordings, transcripts, and data are encrypted at rest and in transit using AES-256.",
+    description: "Call recordings, transcripts, and customer data are encrypted at rest and in transit.",
   },
   {
     icon: Shield,
@@ -18,8 +18,8 @@ const trustItems = [
   },
   {
     icon: Server,
-    title: "99.9% Uptime SLA",
-    description: "Redundant infrastructure ensures your AI agent is always available, even during peak hours.",
+    title: "Monitored Availability",
+    description: "Production call flows are monitored so issues can be identified and escalated quickly.",
   },
   {
     icon: FileCheck,

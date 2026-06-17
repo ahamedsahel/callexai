@@ -22,7 +22,7 @@ const industries = [
       "Post-visit follow-up calls",
     ],
     pain: "Overloaded front desk staff, missed appointment calls, patients going to competitors.",
-    result: "Clinics using CallexAI report 40% fewer missed calls and 30% increase in bookings.",
+    result: "Designed to reduce missed appointment calls, speed up intake, and keep patient follow-up organized.",
     href: "/demo",
   },
   {
@@ -38,7 +38,7 @@ const industries = [
       "Developer project inquiry handling",
     ],
     pain: "Agents can't answer every call. Leads go cold. Viewings don't get scheduled.",
-    result: "Real estate clients triple their lead capture rate with always-on AI agents.",
+    result: "Designed to capture inquiries after hours, qualify buyer intent, and schedule viewings faster.",
     href: "/demo",
   },
   {
@@ -54,7 +54,7 @@ const industries = [
       "Employer client intake and follow-up",
     ],
     pain: "HR teams waste hours on screening calls. Qualified candidates get missed.",
-    result: "HR agencies screen 10x more candidates without adding headcount.",
+    result: "Designed to make first-round screening consistent and reduce manual scheduling work.",
     href: "/demo",
   },
   {
@@ -70,7 +70,7 @@ const industries = [
       "After-hours call handling",
     ],
     pain: "Front desk staff overwhelmed with intake calls. After-hours inquiries lost.",
-    result: "Law firms never miss a client inquiry and fill their consultation calendar automatically.",
+    result: "Designed to capture intake details professionally and route urgent matters to the right person.",
     href: "/demo",
   },
   {
@@ -86,7 +86,7 @@ const industries = [
       "Student follow-up calls",
     ],
     pain: "Admissions team can't keep up with inquiries during enrollment season.",
-    result: "Training institutes increase enrollment by automating the entire inquiry-to-enrollment funnel.",
+    result: "Designed to answer course questions quickly and move serious prospects toward advisor calls.",
     href: "/demo",
   },
   {
@@ -102,7 +102,7 @@ const industries = [
       "Existing client support",
     ],
     pain: "Consultants are too busy to answer every inquiry. Leads go cold before follow-up.",
-    result: "Professional services firms convert more inquiries into paid engagements.",
+    result: "Designed to qualify new inquiries and keep proposal follow-up from slipping through the cracks.",
     href: "/demo",
   },
   {
@@ -118,7 +118,7 @@ const industries = [
       "Customer satisfaction follow-up",
     ],
     pain: "Dispatch staff overwhelmed. Service requests lost. Customer frustration.",
-    result: "Maintenance companies reduce response time and increase customer satisfaction scores.",
+    result: "Designed to log requests clearly, escalate emergencies, and keep customers updated.",
     href: "/demo",
   },
   {
@@ -134,14 +134,14 @@ const industries = [
       "Post-purchase follow-up",
     ],
     pain: "Support team buried in repetitive calls. Long wait times. Low CSAT scores.",
-    result: "E-commerce companies resolve 70% of support calls without human involvement.",
+    result: "Designed to deflect repetitive order-status calls and escalate delivery issues cleanly.",
     href: "/demo",
   },
   {
     emoji: "📞",
     name: "Sales Teams",
     description:
-      "Your AI is the perfect SDR — it calls hundreds of prospects per day, delivers personalized openers, handles early objections, and books demos for your closers.",
+      "Your AI supports SDR workflows by calling approved prospect lists, delivering consistent openers, handling early qualification, and booking demos for your closers.",
     useCases: [
       "Outbound lead prospecting at scale",
       "Demo and meeting booking",
@@ -150,7 +150,7 @@ const industries = [
       "Event and webinar invitation calls",
     ],
     pain: "SDRs burn time on unqualified calls. Lead-to-meeting conversion is low.",
-    result: "Sales teams book 5x more demos with AI-powered outbound calling.",
+    result: "Designed to reach more prospects, qualify interest, and book meetings for human closers.",
     href: "/demo",
   },
 ];

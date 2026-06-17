@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { ArrowRight, Phone } from "lucide-react";
+import { ArrowRight } from "lucide-react";
+import { BrandLogo } from "@/components/BrandLogo";
 
 export function CtaSection() {
   return (
@@ -11,9 +12,10 @@ export function CtaSection() {
       <div className="absolute top-1/2 right-1/3 w-96 h-96 bg-[#7c3aed]/10 rounded-full blur-3xl -translate-y-1/2" />
 
       <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#2563eb] to-[#7c3aed] flex items-center justify-center mx-auto mb-6 shadow-2xl shadow-blue-500/30">
-          <Phone className="w-8 h-8 text-white fill-white" />
-        </div>
+        <BrandLogo
+          className="w-16 h-16 mx-auto mb-6"
+          imageClassName="rounded-2xl"
+        />
 
         <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
           Ready to stop missing{" "}
@@ -42,7 +44,7 @@ export function CtaSection() {
         </div>
 
         <p className="text-sm text-[#475569]">
-          No credit card required · Free 14-day trial · Cancel any time
+          Live demo available · Arabic and English setup · Human handoff included
         </p>
       </div>
     </section>

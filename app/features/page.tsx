@@ -3,7 +3,8 @@ import Link from "next/link";
 import {
   Mic, Globe, ArrowRightLeft, Voicemail, FileText, Brain,
   Database, Calendar, Bell, BarChart3, Webhook, Shield,
-  Clock, Languages, Phone, Zap, CheckCircle2, Star,
+  Clock, Languages, Phone, Zap, CheckCircle2, Star, ClipboardCheck,
+  Settings2, AlertTriangle, LockKeyhole,
 } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -22,8 +23,8 @@ const featureGroups = [
         icon: Mic,
         title: "Inbound Call Handling",
         description:
-          "Your AI agent answers every inbound call instantly — no rings, no hold music, no missed calls. Configure greetings, FAQs, routing rules, and escalation paths.",
-        highlights: ["Unlimited concurrent calls", "< 1 second answer time", "Custom greeting scripts", "Smart call routing"],
+          "Your AI agent answers inbound calls quickly, understands caller intent, follows your approved flow, and routes each conversation to the right next step.",
+        highlights: ["High-volume call handling", "Low-latency responses", "Custom greeting scripts", "Smart call routing"],
       },
       {
         icon: Phone,
@@ -36,7 +37,7 @@ const featureGroups = [
         icon: ArrowRightLeft,
         title: "Human Call Transfer",
         description:
-          "When a caller needs a human, your AI instantly transfers to the right team member, department, or phone number — with full context passed along.",
+          "When a caller needs a human, your AI transfers to the right team member, department, or phone number with the call reason and captured details.",
         highlights: ["Warm & cold transfers", "Context summary for agents", "Transfer to specific extensions", "Fallback routing"],
       },
       {
@@ -64,8 +65,8 @@ const featureGroups = [
         icon: Globe,
         title: "Voice Selection",
         description:
-          "Choose from dozens of natural, expressive AI voices — male and female, Arabic and English. Or clone your own brand voice for full consistency.",
-        highlights: ["30+ voice options", "Custom voice cloning", "Pitch & speed control", "Gender & accent selection"],
+          "Choose a natural AI voice that fits your brand — male or female, Arabic or English. Custom voice options are available on approved plans.",
+        highlights: ["Arabic & English voices", "Custom voice options", "Pitch & speed control", "Gender & accent selection"],
       },
       {
         icon: Brain,
@@ -80,6 +81,41 @@ const featureGroups = [
         description:
           "Choose the underlying AI model powering your agent — optimized for different use cases like sales, support, or scheduling.",
         highlights: ["Multiple model options", "Use-case optimization", "Latency vs accuracy tradeoffs", "Model version control"],
+      },
+    ],
+  },
+  {
+    category: "Operations & Controls",
+    icon: Settings2,
+    color: "from-[#0f766e] to-[#115e59]",
+    features: [
+      {
+        icon: ClipboardCheck,
+        title: "Agent Testing & Approval",
+        description:
+          "Test your agent before it goes live. Review greetings, answers, escalation rules, and booking flows so your team knows exactly what callers will experience.",
+        highlights: ["Sandbox testing", "Call flow review", "Approval checklist", "Go-live readiness"],
+      },
+      {
+        icon: AlertTriangle,
+        title: "Fallbacks & Guardrails",
+        description:
+          "Define what the AI should do when confidence is low, a caller is upset, a topic is sensitive, or a request is outside your approved scope.",
+        highlights: ["Low-confidence fallback", "Sensitive-topic routing", "Human escalation", "Blocked-topic rules"],
+      },
+      {
+        icon: LockKeyhole,
+        title: "Consent & Disclosure Controls",
+        description:
+          "Configure recording notices, AI disclosure language, opt-out behavior, and retention rules to match your business policy and local requirements.",
+        highlights: ["Recording notice", "AI disclosure script", "Opt-out handling", "Retention settings"],
+      },
+      {
+        icon: Database,
+        title: "Field Mapping & Data Quality",
+        description:
+          "Map caller details, lead scores, appointment data, and outcomes into your CRM fields so your team receives clean records instead of messy notes.",
+        highlights: ["CRM field mapping", "Required fields", "Lead scoring", "Duplicate checks"],
       },
     ],
   },
@@ -162,15 +198,15 @@ const featureGroups = [
         icon: Shield,
         title: "Data Encryption",
         description:
-          "All data encrypted at rest with AES-256 and in transit with TLS 1.3. Your calls, transcripts, and customer data are protected end-to-end.",
-        highlights: ["AES-256 at rest", "TLS 1.3 in transit", "Encrypted backups", "Isolated customer data"],
+          "Call recordings, transcripts, and customer data are encrypted at rest and in transit, with access controls for your team.",
+        highlights: ["Encryption at rest", "Encryption in transit", "Encrypted backups", "Isolated customer data"],
       },
       {
         icon: FileText,
         title: "Compliance & Audit Trails",
         description:
-          "GDPR-ready data handling with full audit trails. Log every action, data access, and configuration change for compliance review.",
-        highlights: ["GDPR-compliant", "Full audit logs", "Data retention controls", "Export on request"],
+          "Support compliance reviews with audit trails, retention controls, export options, and data deletion workflows.",
+        highlights: ["GDPR-ready workflows", "Full audit logs", "Data retention controls", "Export on request"],
       },
     ],
   },

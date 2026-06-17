@@ -95,12 +95,18 @@ export default function ContactPage() {
                 <h2 className="text-2xl font-bold text-white mb-2">Send us a message</h2>
                 <p className="text-[#64748b] text-sm mb-6">We respond within 1 business day.</p>
 
-                <form className="space-y-5">
+                <form
+                  action="mailto:suhailasahal73@gmail.com"
+                  method="post"
+                  encType="text/plain"
+                  className="space-y-5"
+                >
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
                       <label className="block text-sm font-medium text-[#94a3b8] mb-1.5">First Name</label>
                       <input
                         type="text"
+                        name="firstName"
                         placeholder="Ahmed"
                         className="w-full px-4 py-3 rounded-xl bg-[#0d1340] border border-[#1e40af]/20 text-white placeholder-[#334155] focus:outline-none focus:border-[#4f8ef7]/50 focus:ring-1 focus:ring-[#4f8ef7]/20 text-sm"
                       />
@@ -109,6 +115,7 @@ export default function ContactPage() {
                       <label className="block text-sm font-medium text-[#94a3b8] mb-1.5">Last Name</label>
                       <input
                         type="text"
+                        name="lastName"
                         placeholder="Al Mansouri"
                         className="w-full px-4 py-3 rounded-xl bg-[#0d1340] border border-[#1e40af]/20 text-white placeholder-[#334155] focus:outline-none focus:border-[#4f8ef7]/50 focus:ring-1 focus:ring-[#4f8ef7]/20 text-sm"
                       />
@@ -119,6 +126,7 @@ export default function ContactPage() {
                     <label className="block text-sm font-medium text-[#94a3b8] mb-1.5">Business Email</label>
                     <input
                       type="email"
+                      name="email"
                       placeholder="ahmed@company.com"
                       className="w-full px-4 py-3 rounded-xl bg-[#0d1340] border border-[#1e40af]/20 text-white placeholder-[#334155] focus:outline-none focus:border-[#4f8ef7]/50 focus:ring-1 focus:ring-[#4f8ef7]/20 text-sm"
                     />
@@ -128,6 +136,7 @@ export default function ContactPage() {
                     <label className="block text-sm font-medium text-[#94a3b8] mb-1.5">Company Name</label>
                     <input
                       type="text"
+                      name="company"
                       placeholder="Your company name"
                       className="w-full px-4 py-3 rounded-xl bg-[#0d1340] border border-[#1e40af]/20 text-white placeholder-[#334155] focus:outline-none focus:border-[#4f8ef7]/50 focus:ring-1 focus:ring-[#4f8ef7]/20 text-sm"
                     />
@@ -135,7 +144,7 @@ export default function ContactPage() {
 
                   <div>
                     <label className="block text-sm font-medium text-[#94a3b8] mb-1.5">Industry</label>
-                    <select className="w-full px-4 py-3 rounded-xl bg-[#0d1340] border border-[#1e40af]/20 text-white focus:outline-none focus:border-[#4f8ef7]/50 text-sm">
+                    <select name="industry" className="w-full px-4 py-3 rounded-xl bg-[#0d1340] border border-[#1e40af]/20 text-white focus:outline-none focus:border-[#4f8ef7]/50 text-sm">
                       <option value="">Select your industry</option>
                       <option>Clinics & Healthcare</option>
                       <option>Real Estate</option>
@@ -152,7 +161,7 @@ export default function ContactPage() {
 
                   <div>
                     <label className="block text-sm font-medium text-[#94a3b8] mb-1.5">What are you looking for?</label>
-                    <select className="w-full px-4 py-3 rounded-xl bg-[#0d1340] border border-[#1e40af]/20 text-white focus:outline-none focus:border-[#4f8ef7]/50 text-sm">
+                    <select name="topic" className="w-full px-4 py-3 rounded-xl bg-[#0d1340] border border-[#1e40af]/20 text-white focus:outline-none focus:border-[#4f8ef7]/50 text-sm">
                       <option value="">Select a topic</option>
                       <option>Book a product demo</option>
                       <option>Pricing information</option>
@@ -167,6 +176,7 @@ export default function ContactPage() {
                     <label className="block text-sm font-medium text-[#94a3b8] mb-1.5">Message</label>
                     <textarea
                       rows={4}
+                      name="message"
                       placeholder="Tell us about your business and what you need..."
                       className="w-full px-4 py-3 rounded-xl bg-[#0d1340] border border-[#1e40af]/20 text-white placeholder-[#334155] focus:outline-none focus:border-[#4f8ef7]/50 focus:ring-1 focus:ring-[#4f8ef7]/20 text-sm resize-none"
                     />

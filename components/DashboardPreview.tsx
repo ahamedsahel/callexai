@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
-  Phone, PhoneOff, Mic, MicOff, BarChart3, FileText,
+  Phone, Mic, MicOff,
   Settings, User, ChevronDown, Globe, Brain, Volume2,
   CheckCircle2, Clock, TrendingUp, AlertCircle, Headphones,
 } from "lucide-react";

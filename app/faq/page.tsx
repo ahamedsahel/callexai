@@ -18,7 +18,7 @@ const faqCategories = [
       },
       {
         q: "How quickly can I go live?",
-        a: "For most use cases, you can go live the same day you sign up. Our basic AI Receptionist template can be configured and deployed in under 30 minutes. More complex setups (custom CRM integration, multiple agents, advanced routing) typically take 1–3 business days.",
+        a: "A simple AI Receptionist can usually be configured the same day. Before going live, we recommend testing the greeting, FAQs, transfer rules, and fallback behavior. More complex setups such as custom CRM integration, multiple agents, and advanced routing typically take 1–3 business days.",
       },
       {
         q: "Do I get a UAE phone number?",
@@ -26,7 +26,7 @@ const faqCategories = [
       },
       {
         q: "Is there a free trial?",
-        a: "Yes. Every plan starts with a 14-day free trial. You get full access to the Growth plan features with no credit card required. After 14 days, you can choose the plan that fits your needs or cancel — no questions asked.",
+        a: "Yes. Trial access is available for qualified businesses so you can test call flows, voice quality, transcripts, summaries, and integrations before committing to a paid plan.",
       },
       {
         q: "Can I use CallexAI with my existing phone number?",
@@ -43,7 +43,7 @@ const faqCategories = [
       },
       {
         q: "How natural does the AI voice sound?",
-        a: "Very natural. We use state-of-the-art neural text-to-speech technology that sounds like a real, professional person — not a robotic automated system. You can choose from multiple voice options (male, female, different accents) to match your brand. Callers often don't realize they're speaking to an AI.",
+        a: "The voice is designed to sound natural and professional, with multiple male and female options for Arabic and English. We still recommend transparent disclosure where appropriate, because trust matters more than pretending the caller is speaking to a human.",
       },
       {
         q: "Can I upload my own knowledge base?",
@@ -68,7 +68,7 @@ const faqCategories = [
       },
       {
         q: "Can CallexAI handle multiple calls at the same time?",
-        a: "Yes. Unlike a human receptionist who can only handle one call at a time, your CallexAI agent handles unlimited concurrent calls. If 50 people call at the same time, all 50 are answered instantly.",
+        a: "Yes. CallexAI can handle multiple concurrent calls, unlike a single receptionist. Exact capacity depends on your plan, phone setup, and fair-use limits, and we size this during onboarding for high-volume teams.",
       },
       {
         q: "Can I set different behaviors for business hours vs. after hours?",
@@ -89,7 +89,7 @@ const faqCategories = [
     questions: [
       {
         q: "Which CRM systems does CallexAI integrate with?",
-        a: "We have native integrations with HubSpot, Zoho CRM, and Salesforce. We also support Pipedrive, Freshsales, and many other CRMs through our API and webhook system. If you use a CRM not on this list, contact us and we'll assess custom integration options.",
+        a: "We support integrations with HubSpot, Zoho CRM, Salesforce, Pipedrive, Freshsales, and custom systems through API and webhooks. During setup, we map fields such as caller name, phone number, lead score, appointment time, transcript link, and call outcome into your CRM.",
       },
       {
         q: "Can CallexAI book appointments directly into my calendar?",
@@ -122,7 +122,7 @@ const faqCategories = [
       },
       {
         q: "Are there any setup fees?",
-        a: "No. There are no setup fees, onboarding fees, or hidden charges. You pay only the monthly plan price plus any add-ons you choose. The 14-day free trial has no cost at all.",
+        a: "Standard onboarding is included for published plans. Some custom projects, such as complex CRM work, dedicated telephony configuration, or enterprise security reviews, may require a scoped implementation fee that is agreed before work starts.",
       },
     ],
   },
@@ -131,7 +131,7 @@ const faqCategories = [
     questions: [
       {
         q: "How is my call data stored and protected?",
-        a: "All call recordings, transcripts, and customer data are encrypted at rest using AES-256 encryption and in transit using TLS 1.3. Data is stored in secure cloud infrastructure with access control, audit logging, and regular security audits. Your data is completely isolated from other customers.",
+        a: "Call recordings, transcripts, and customer data are encrypted at rest and in transit. Access is controlled by account permissions, important actions are logged, and retention settings can be configured around your business policy.",
       },
       {
         q: "Do you sell or share my data?",
@@ -139,7 +139,7 @@ const faqCategories = [
       },
       {
         q: "Is CallexAI GDPR compliant?",
-        a: "Yes. CallexAI follows GDPR-compliant data handling practices including clear data retention policies, data subject access requests, the right to be forgotten, and data processing agreements. We also comply with UAE data protection regulations.",
+        a: "CallexAI is designed with GDPR-ready workflows such as retention controls, export support, deletion requests, and data processing agreements. Compliance obligations can vary by industry and country, so regulated teams should review their final setup with their legal or compliance advisor.",
       },
       {
         q: "Can I delete my data?",

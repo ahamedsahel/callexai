@@ -36,10 +36,10 @@ const values = [
 ];
 
 const stats = [
-  { value: "50,000+", label: "Calls handled monthly" },
-  { value: "AED 2M+", label: "Revenue generated for clients" },
-  { value: "9", label: "Industries served" },
-  { value: "99.9%", label: "Platform uptime" },
+  { value: "UAE", label: "Built for local phone workflows" },
+  { value: "AR/EN", label: "Arabic and English first" },
+  { value: "9", label: "Primary use cases covered" },
+  { value: "24/7", label: "Monitoring-ready call flows" },
 ];
 
 export default function AboutPage() {
@@ -83,12 +83,12 @@ export default function AboutPage() {
                 </p>
                 <p>
                   We started with a single use case: AI receptionists for clinics. The results were
-                  immediate. Clinics answered 100% of their inbound calls. Appointment bookings went up.
-                  Front desk staff got their evenings back.
+                  clear. Clinics needed faster intake, better after-hours coverage, and clean summaries
+                  that their teams could trust the next morning.
                 </p>
                 <p>
                   We expanded from there — adding sales agents, support agents, lead qualification,
-                  and outbound calling. Today, CallexAI handles tens of thousands of calls every month
+                  and outbound calling. Today, CallexAI is focused on the workflows that matter most
                   for businesses across the UAE, Saudi Arabia, and the wider GCC.
                 </p>
                 <p>

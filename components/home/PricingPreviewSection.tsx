@@ -37,7 +37,7 @@ const plans = [
       "WhatsApp notifications",
       "Arabic & English",
     ],
-    cta: "Start Free Trial",
+    cta: "Request Trial Access",
     href: "/pricing",
     featured: true,
   },
@@ -81,7 +81,7 @@ export function PricingPreviewSection() {
             <span className="gradient-text">hidden surprises</span>
           </h2>
           <p className="text-lg text-[#64748b] max-w-2xl mx-auto">
-            Start with a free trial. Scale as you grow. Cancel any time.
+            Start with the call volume you need now, then scale agents, minutes, and integrations as your workflows grow.
           </p>
         </motion.div>
 
